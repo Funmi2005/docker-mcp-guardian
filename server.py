@@ -20,6 +20,8 @@ from mcp.server.fastmcp import FastMCP
 from requests.exceptions import ConnectionError as RequestsConnectionError
 from requests.exceptions import ReadTimeout
 
+import utils.transport
+import utils.session
 logging.basicConfig(stream=sys.stderr, level=os.environ.get("GUARDIAN_LOG_LEVEL", "INFO"))
 log = logging.getLogger("docker-mcp-guardian")
 
